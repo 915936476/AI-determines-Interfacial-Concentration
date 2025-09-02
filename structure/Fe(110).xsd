@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="latin1"?>
+<!DOCTYPE XSD []>
+<XSD Version="19.1" WrittenBy="Materials Studio 19.1">
+	<AtomisticTreeRoot ID="1" NumProperties="62" NumChildren="1">
+		<Property Name="AngleAxisType" DefinedOn="AngleBetweenPlanesBender" Type="Enumerated"/>
+		<Property Name="AngleEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BeadDocumentID" DefinedOn="MesoMoleculeSet" Type="String"/>
+		<Property Name="BendBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BendTorsionBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="BondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="EFGAsymmetry" DefinedOn="Atom" Type="Double"/>
+		<Property Name="EFGQuadrupolarCoupling" DefinedOn="Atom" Type="Double"/>
+		<Property Name="ElectrostaticEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="FaceMillerIndex" DefinedOn="GrowthFace" Type="MillerIndex"/>
+		<Property Name="FacetTransparency" DefinedOn="GrowthFace" Type="Float"/>
+		<Property Name="FermiLevel" DefinedOn="ScalarFieldBase" Type="Double"/>
+		<Property Name="Force" DefinedOn="Matter" Type="CoDirection"/>
+		<Property Name="FrameFilter" DefinedOn="Trajectory" Type="String"/>
+		<Property Name="HarmonicForceConstant" DefinedOn="HarmonicRestraint" Type="Double"/>
+		<Property Name="HarmonicMinimum" DefinedOn="HarmonicRestraint" Type="Double"/>
+		<Property Name="HydrogenBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ImportOrder" DefinedOn="Bondable" Type="UnsignedInteger"/>
+		<Property Name="InversionEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="IsBackboneAtom" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsChiralCenter" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsOutOfPlane" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsRepeatArrowVisible" DefinedOn="ElectrodeWire" Type="Boolean"/>
+		<Property Name="KineticEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="LineExtentPadding" DefinedOn="BestFitLineMonitor" Type="Double"/>
+		<Property Name="LinkageGroupName" DefinedOn="Linkage" Type="String"/>
+		<Property Name="ListIdentifier" DefinedOn="PropertyList" Type="String"/>
+		<Property Name="NMRShielding" DefinedOn="Atom" Type="Double"/>
+		<Property Name="NonBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="NormalMode" DefinedOn="Bondable" Type="Direction"/>
+		<Property Name="NormalModeFrequency" DefinedOn="Bondable" Type="Double"/>
+		<Property Name="NumScanSteps" DefinedOn="LinearScan" Type="UnsignedInteger"/>
+		<Property Name="OrbitalCutoffRadius" DefinedOn="Bondable" Type="Double"/>
+		<Property Name="PlaneExtentPadding" DefinedOn="BestFitPlaneMonitor" Type="Double"/>
+		<Property Name="PotentialEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="QuantizationValue" DefinedOn="ScalarFieldBase" Type="Double"/>
+		<Property Name="RelativeVelocity" DefinedOn="Matter" Type="Direction"/>
+		<Property Name="RepeatArrowScale" DefinedOn="ElectrodeWire" Type="Float"/>
+		<Property Name="RestraintEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ScanEnd" DefinedOn="LinearScan" Type="Double"/>
+		<Property Name="ScanStart" DefinedOn="LinearScan" Type="Double"/>
+		<Property Name="SeparatedStretchStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ServerDipoleMoment" DefinedOn="MatterGroupProperties" Type="Direction"/>
+		<Property Name="SimulationStep" DefinedOn="Trajectory" Type="Integer"/>
+		<Property Name="SpinQuantizationDirection" DefinedOn="Atom" Type="Direction"/>
+		<Property Name="Stiffness" DefinedOn="SymmetryMatterHessian" Type="Matrix6x6"/>
+		<Property Name="StretchBendStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="StretchStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="StretchTorsionStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="Temperature" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ThreeBodyNonBondEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionBendBendEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TorsionStretchEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="TotalEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="Units" DefinedOn="ScalarFieldBase" Type="String"/>
+		<Property Name="ValenceCrossTermEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="ValenceDiagonalEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="VanDerWaalsEnergy" DefinedOn="ClassicalEnergyHolder" Type="Double"/>
+		<Property Name="_ServerAtomNames" DefinedOn="IndexProvider" Type="String"/>
+		<Property Name="_Stress" DefinedOn="MatterSymmetrySystem" Type="Matrix"/>
+		<Property Name="_TrajectoryStress" DefinedOn="MatterSymmetrySystem" Type="Matrix"/>
+		<SymmetrySystem ID="2" Mapping="3" Children="ci(239):239+4" Normalized="1" Name="Fe" OverspecificationTolerance="0.05" HasSymmetryHistory="1">
+			<MappingSet ID="243" SymmetryDefinition="161" ActiveSystem="2" NumFamilies="1" OwnsTotalConstraintMapping="1" TotalConstraintMapping="3">
+				<MappingFamily ID="244" NumImageMappings="42">
+					<IdentityMapping ID="245" Element="1,0,0,0,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(225):32+4,57,74,100,124,128,147,2+37,40,44,52,153,2+42,58,84,99,39,46,51,62,80,92,107,155,158,41,47,49,53,66,154,159,45,48,55,61,71,82,88,103,119,149,56,59,76,50,63,68,157,54,64,67,70,90,110,117,135,152,60,65,72,78,75,77,101,125,69,106,140,73,79,118,136,81,86,93,108,156,83,87,91,95,112,85,89,96,104,120,150,98,102,127,94,109,116,132,97,111,114,121,138,151,105,113,123,131,144,126,129,115,133,141,122,134,139,143,130,137,145,148,142,146,160,36,68+162" DefectObjects="ci(15):161,246,13+230" NumImages="225" NumDefects="15">
+						<Atom3d ID="4" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe1" DisplayStyle="Ball and Stick" XYZ="0.0885799999999999,0.37527,0.0477" Connections="ci(10):57,74,100,124,128,147,4+247" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="5" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe2" DisplayStyle="Ball and Stick" XYZ="0.83858,0.875269999999996,0.14253" Connections="ci(14):2+37,40,44,52,153,8+251" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="6" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe3" DisplayStyle="Ball and Stick" XYZ="0.83858,0.625269999999999,0.0477" Connections="ci(10):37,2+42,58,84,99,162,3+259" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="7" Mapping="245" Parent="2" Name="Fe4" DisplayStyle="Ball and Stick" XYZ="0.58869,0.625249999999998,0.3332" Connections="ci(10):39,46,51,62,80,92,107,155,158,262" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="8" Mapping="245" Parent="2" Name="Fe5" DisplayStyle="Ball and Stick" XYZ="0.5887,0.875339999999999,0.23874" Connections="ci(14):2+38,41,47,49,53,66,154,159,5+263" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="9" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe6" DisplayStyle="Ball and Stick" XYZ="0.58858,0.62527,0.14253" Connections="ci(14):3+40,45,48,55,61,71,82,88,103,119,149,268" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="10" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe7" DisplayStyle="Ball and Stick" XYZ="0.58858,0.875269999999997,0.0477" Connections="ci(10):3+43,56,59,76,4+269" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="11" Mapping="245" Parent="2" Name="Fe8" DisplayStyle="Ball and Stick" XYZ="0.33859,0.875249999999999,0.33319" Connections="ci(10):2+46,50,63,68,157,4+273" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="12" Mapping="245" Parent="2" Name="Fe9" DisplayStyle="Ball and Stick" XYZ="0.33858,0.62538,0.23872" Connections="ci(14):4+48,54,64,67,70,90,110,117,135,152,277" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="13" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe10" DisplayStyle="Ball and Stick" XYZ="0.33858,0.875269999999998,0.14253" Connections="ci(14):5+52,60,65,72,78,163,4+278" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="14" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe11" DisplayStyle="Ball and Stick" XYZ="0.33858,0.62527,0.0477" Connections="ci(10):5+57,75,77,101,125,164" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="15" Mapping="245" Parent="2" Name="Fe12" DisplayStyle="Ball and Stick" XYZ="0.08846,0.62525,0.3332" Connections="ci(10):3+62,69,106,140,165,3+282" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="16" Mapping="245" Parent="2" Name="Fe13" DisplayStyle="Ball and Stick" XYZ="0.0885799999999999,0.87535,0.23874" Connections="ci(14):5+65,73,2+166,6+285" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="17" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe14" DisplayStyle="Ball and Stick" XYZ="0.0885799999999999,0.625270000000001,0.14253" Connections="ci(14):6+70,79,118,136,3+168,2+291" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="18" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe15" DisplayStyle="Ball and Stick" XYZ="0.0885799999999999,0.875269999999999,0.0477" Connections="ci(10):4+76,3+171,3+293" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="19" Mapping="245" Parent="2" Name="Fe16" DisplayStyle="Ball and Stick" XYZ="0.83854,0.37518,0.33319" Connections="ci(10):2+80,86,93,108,156,174,3+296" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="20" Mapping="245" Parent="2" Name="Fe17" DisplayStyle="Ball and Stick" XYZ="0.83854,0.12534,0.23873" Connections="ci(14):81,83,87,91,95,112,3+175,5+299" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="21" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe18" DisplayStyle="Ball and Stick" XYZ="0.83858,0.37527,0.14253" Connections="ci(14):4+82,89,96,104,120,150,2+178,3+304" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="22" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe19" DisplayStyle="Ball and Stick" XYZ="0.83858,0.12527,0.0477" Connections="ci(10):85,98,102,127,4+180,2+307" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="23" Mapping="245" Parent="2" Name="Fe20" DisplayStyle="Ball and Stick" XYZ="0.58868,0.12518,0.33321" Connections="ci(10):2+86,94,109,116,132,2+184,2+309" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="24" Mapping="245" Parent="2" Name="Fe21" DisplayStyle="Ball and Stick" XYZ="0.58868,0.375329999999999,0.23873" Connections="ci(14):7+88,97,111,114,121,138,151,311" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="25" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe22" DisplayStyle="Ball and Stick" XYZ="0.58858,0.125269999999999,0.14253" Connections="ci(14):4+95,105,113,123,131,144,4+186,312" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="26" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe23" DisplayStyle="Ball and Stick" XYZ="0.58858,0.375269999999999,0.0477" Connections="ci(10):7+99,126,129,190" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="27" Mapping="245" Parent="2" Name="Fe24" DisplayStyle="Ball and Stick" XYZ="0.33858,0.37518,0.33319" Connections="ci(10):6+106,115,133,141,191" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="28" Mapping="245" Parent="2" Name="Fe25" DisplayStyle="Ball and Stick" XYZ="0.33859,0.125339999999999,0.23872" Connections="ci(14):5+112,122,134,139,143,5+192" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="29" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe26" DisplayStyle="Ball and Stick" XYZ="0.33858,0.37527,0.14253" Connections="ci(14):10+117,130,137,145,197" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="30" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe27" DisplayStyle="Ball and Stick" XYZ="0.33858,0.12527,0.0477" Connections="ci(10):5+127,148,4+198" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="31" Mapping="245" Parent="2" Name="Fe28" DisplayStyle="Ball and Stick" XYZ="0.0884799999999999,0.125179999999999,0.33321" Connections="ci(10):3+132,142,5+202,313" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="32" Mapping="245" Parent="2" Name="Fe29" DisplayStyle="Ball and Stick" XYZ="0.0885899999999999,0.37533,0.23874" Connections="ci(14):8+135,146,4+207,314" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="33" Mapping="245" Parent="2" RestrictedBy="36" RestrictedProperties="XYZ" Name="Fe30" DisplayStyle="Ball and Stick" XYZ="0.08858,0.12527,0.14253" Connections="ci(14):6+143,8+211" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="34" Mapping="245" Parent="2" Name="Fe31" DisplayStyle="Ball and Stick" XYZ="0.83855,0.62537,0.23872" Connections="ci(14):8+149,160,5+219" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Atom3d ID="35" Mapping="245" Parent="2" Name="Fe32" DisplayStyle="Ball and Stick" XYZ="0.83854,0.875249999999998,0.33319" Connections="ci(10):4+157,6+224" TemperatureType="Isotropic" AnisotropicTemperature="0,0,0,0,0,0,0,0,0" Components="Fe"/>
+						<Bond ID="57" Mapping="245" Parent="2" Connects="14,4"/>
+						<Bond ID="74" Mapping="245" Parent="2" Connects="17,4"/>
+						<Bond ID="100" Mapping="245" Parent="2" Connects="26,4"/>
+						<Bond ID="124" Mapping="245" Parent="2" Connects="29,4"/>
+						<Bond ID="128" Mapping="245" Parent="2" Connects="30,4"/>
+						<Bond ID="147" Mapping="245" Parent="2" Connects="33,4"/>
+						<Bond ID="37" Mapping="245" Parent="2" Connects="6,5"/>
+						<Bond ID="38" Mapping="245" Parent="2" Connects="8,5"/>
+						<Bond ID="40" Mapping="245" Parent="2" Connects="9,5"/>
+						<Bond ID="44" Mapping="245" Parent="2" Connects="10,5"/>
+						<Bond ID="52" Mapping="245" Parent="2" Connects="13,5"/>
+						<Bond ID="153" Mapping="245" Parent="2" Connects="34,5"/>
+						<Bond ID="42" Mapping="245" Parent="2" Connects="9,6"/>
+						<Bond ID="43" Mapping="245" Parent="2" Connects="10,6"/>
+						<Bond ID="58" Mapping="245" Parent="2" Connects="14,6"/>
+						<Bond ID="84" Mapping="245" Parent="2" Connects="21,6"/>
+						<Bond ID="99" Mapping="245" Parent="2" Connects="26,6"/>
+						<Bond ID="39" Mapping="245" Parent="2" Connects="8,7"/>
+						<Bond ID="46" Mapping="245" Parent="2" Connects="11,7"/>
+						<Bond ID="51" Mapping="245" Parent="2" Connects="12,7"/>
+						<Bond ID="62" Mapping="245" Parent="2" Connects="15,7"/>
+						<Bond ID="80" Mapping="245" Parent="2" Connects="19,7"/>
+						<Bond ID="92" Mapping="245" Parent="2" Connects="24,7"/>
+						<Bond ID="107" Mapping="245" Parent="2" Connects="27,7"/>
+						<Bond ID="155" Mapping="245" Parent="2" Connects="34,7"/>
+						<Bond ID="158" Mapping="245" Parent="2" Connects="35,7"/>
+						<Bond ID="41" Mapping="245" Parent="2" Connects="9,8"/>
+						<Bond ID="47" Mapping="245" Parent="2" Connects="11,8"/>
+						<Bond ID="49" Mapping="245" Parent="2" Connects="12,8"/>
+						<Bond ID="53" Mapping="245" Parent="2" Connects="13,8"/>
+						<Bond ID="66" Mapping="245" Parent="2" Connects="16,8"/>
+						<Bond ID="154" Mapping="245" Parent="2" Connects="34,8"/>
+						<Bond ID="159" Mapping="245" Parent="2" Connects="35,8"/>
+						<Bond ID="45" Mapping="245" Parent="2" Connects="10,9"/>
+						<Bond ID="48" Mapping="245" Parent="2" Connects="12,9"/>
+						<Bond ID="55" Mapping="245" Parent="2" Connects="13,9"/>
+						<Bond ID="61" Mapping="245" Parent="2" Connects="14,9"/>
+						<Bond ID="71" Mapping="245" Parent="2" Connects="17,9"/>
+						<Bond ID="82" Mapping="245" Parent="2" Connects="21,9"/>
+						<Bond ID="88" Mapping="245" Parent="2" Connects="24,9"/>
+						<Bond ID="103" Mapping="245" Parent="2" Connects="26,9"/>
+						<Bond ID="119" Mapping="245" Parent="2" Connects="29,9"/>
+						<Bond ID="149" Mapping="245" Parent="2" Connects="34,9"/>
+						<Bond ID="56" Mapping="245" Parent="2" Connects="13,10"/>
+						<Bond ID="59" Mapping="245" Parent="2" Connects="14,10"/>
+						<Bond ID="76" Mapping="245" Parent="2" Connects="18,10"/>
+						<Bond ID="50" Mapping="245" Parent="2" Connects="12,11"/>
+						<Bond ID="63" Mapping="245" Parent="2" Connects="15,11"/>
+						<Bond ID="68" Mapping="245" Parent="2" Connects="16,11"/>
+						<Bond ID="157" Mapping="245" Parent="2" Connects="35,11"/>
+						<Bond ID="54" Mapping="245" Parent="2" Connects="13,12"/>
+						<Bond ID="64" Mapping="245" Parent="2" Connects="15,12"/>
+						<Bond ID="67" Mapping="245" Parent="2" Connects="16,12"/>
+						<Bond ID="70" Mapping="245" Parent="2" Connects="17,12"/>
+						<Bond ID="90" Mapping="245" Parent="2" Connects="24,12"/>
+						<Bond ID="110" Mapping="245" Parent="2" Connects="27,12"/>
+						<Bond ID="117" Mapping="245" Parent="2" Connects="29,12"/>
+						<Bond ID="135" Mapping="245" Parent="2" Connects="32,12"/>
+						<Bond ID="152" Mapping="245" Parent="2" Connects="34,12"/>
+						<Bond ID="60" Mapping="245" Parent="2" Connects="14,13"/>
+						<Bond ID="65" Mapping="245" Parent="2" Connects="16,13"/>
+						<Bond ID="72" Mapping="245" Parent="2" Connects="17,13"/>
+						<Bond ID="78" Mapping="245" Parent="2" Connects="18,13"/>
+						<Bond ID="75" Mapping="245" Parent="2" Connects="17,14"/>
+						<Bond ID="77" Mapping="245" Parent="2" Connects="18,14"/>
+						<Bond ID="101" Mapping="245" Parent="2" Connects="26,14"/>
+						<Bond ID="125" Mapping="245" Parent="2" Connects="29,14"/>
+						<Bond ID="69" Mapping="245" Parent="2" Connects="16,15"/>
+						<Bond ID="106" Mapping="245" Parent="2" Connects="27,15"/>
+						<Bond ID="140" Mapping="245" Parent="2" Connects="32,15"/>
+						<Bond ID="73" Mapping="245" Parent="2" Connects="17,16"/>
+						<Bond ID="79" Mapping="245" Parent="2" Connects="18,17"/>
+						<Bond ID="118" Mapping="245" Parent="2" Connects="29,17"/>
+						<Bond ID="136" Mapping="245" Parent="2" Connects="32,17"/>
+						<Bond ID="81" Mapping="245" Parent="2" Connects="20,19"/>
+						<Bond ID="86" Mapping="245" Parent="2" Connects="23,19"/>
+						<Bond ID="93" Mapping="245" Parent="2" Connects="24,19"/>
+						<Bond ID="108" Mapping="245" Parent="2" Connects="27,19"/>
+						<Bond ID="156" Mapping="245" Parent="2" Connects="34,19"/>
+						<Bond ID="83" Mapping="245" Parent="2" Connects="21,20"/>
+						<Bond ID="87" Mapping="245" Parent="2" Connects="23,20"/>
+						<Bond ID="91" Mapping="245" Parent="2" Connects="24,20"/>
+						<Bond ID="95" Mapping="245" Parent="2" Connects="25,20"/>
+						<Bond ID="112" Mapping="245" Parent="2" Connects="28,20"/>
+						<Bond ID="85" Mapping="245" Parent="2" Connects="22,21"/>
+						<Bond ID="89" Mapping="245" Parent="2" Connects="24,21"/>
+						<Bond ID="96" Mapping="245" Parent="2" Connects="25,21"/>
+						<Bond ID="104" Mapping="245" Parent="2" Connects="26,21"/>
+						<Bond ID="120" Mapping="245" Parent="2" Connects="29,21"/>
+						<Bond ID="150" Mapping="245" Parent="2" Connects="34,21"/>
+						<Bond ID="98" Mapping="245" Parent="2" Connects="25,22"/>
+						<Bond ID="102" Mapping="245" Parent="2" Connects="26,22"/>
+						<Bond ID="127" Mapping="245" Parent="2" Connects="30,22"/>
+						<Bond ID="94" Mapping="245" Parent="2" Connects="24,23"/>
+						<Bond ID="109" Mapping="245" Parent="2" Connects="27,23"/>
+						<Bond ID="116" Mapping="245" Parent="2" Connects="28,23"/>
+						<Bond ID="132" Mapping="245" Parent="2" Connects="31,23"/>
+						<Bond ID="97" Mapping="245" Parent="2" Connects="25,24"/>
+						<Bond ID="111" Mapping="245" Parent="2" Connects="27,24"/>
+						<Bond ID="114" Mapping="245" Parent="2" Connects="28,24"/>
+						<Bond ID="121" Mapping="245" Parent="2" Connects="29,24"/>
+						<Bond ID="138" Mapping="245" Parent="2" Connects="32,24"/>
+						<Bond ID="151" Mapping="245" Parent="2" Connects="34,24"/>
+						<Bond ID="105" Mapping="245" Parent="2" Connects="26,25"/>
+						<Bond ID="113" Mapping="245" Parent="2" Connects="28,25"/>
+						<Bond ID="123" Mapping="245" Parent="2" Connects="29,25"/>
+						<Bond ID="131" Mapping="245" Parent="2" Connects="30,25"/>
+						<Bond ID="144" Mapping="245" Parent="2" Connects="33,25"/>
+						<Bond ID="126" Mapping="245" Parent="2" Connects="29,26"/>
+						<Bond ID="129" Mapping="245" Parent="2" Connects="30,26"/>
+						<Bond ID="115" Mapping="245" Parent="2" Connects="28,27"/>
+						<Bond ID="133" Mapping="245" Parent="2" Connects="31,27"/>
+						<Bond ID="141" Mapping="245" Parent="2" Connects="32,27"/>
+						<Bond ID="122" Mapping="245" Parent="2" Connects="29,28"/>
+						<Bond ID="134" Mapping="245" Parent="2" Connects="31,28"/>
+						<Bond ID="139" Mapping="245" Parent="2" Connects="32,28"/>
+						<Bond ID="143" Mapping="245" Parent="2" Connects="33,28"/>
+						<Bond ID="130" Mapping="245" Parent="2" Connects="30,29"/>
+						<Bond ID="137" Mapping="245" Parent="2" Connects="32,29"/>
+						<Bond ID="145" Mapping="245" Parent="2" Connects="33,29"/>
+						<Bond ID="148" Mapping="245" Parent="2" Connects="33,30"/>
+						<Bond ID="142" Mapping="245" Parent="2" Connects="32,31"/>
+						<Bond ID="146" Mapping="245" Parent="2" Connects="33,32"/>
+						<Bond ID="160" Mapping="245" Parent="2" Connects="35,34"/>
+						<CompleteRestriction ID="36" Mapping="245" Parent="2" RestrictsObjects="ci(16):3+4,2+9,2+13,2+17,2+21,2+25,2+29,33" RestrictsProperties="XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ,XYZ"/>
+						<Bond ID="162" Mapping="245" Parent="2" Connects="6,315"/>
+						<Bond ID="163" Mapping="245" Parent="2" Connects="13,316"/>
+						<Bond ID="164" Mapping="245" Parent="2" Connects="14,317"/>
+						<Bond ID="165" Mapping="245" Parent="2" Connects="15,318"/>
+						<Bond ID="166" Mapping="245" Parent="2" Connects="16,316"/>
+						<Bond ID="167" Mapping="245" Parent="2" Connects="16,319"/>
+						<Bond ID="168" Mapping="245" Parent="2" Connects="17,320"/>
+						<Bond ID="169" Mapping="245" Parent="2" Connects="17,316"/>
+						<Bond ID="170" Mapping="245" Parent="2" Connects="17,317"/>
+						<Bond ID="171" Mapping="245" Parent="2" Connects="18,321"/>
+						<Bond ID="172" Mapping="245" Parent="2" Connects="18,317"/>
+						<Bond ID="173" Mapping="245" Parent="2" Connects="18,316"/>
+						<Bond ID="174" Mapping="245" Parent="2" Connects="19,322"/>
+						<Bond ID="175" Mapping="245" Parent="2" Connects="20,323"/>
+						<Bond ID="176" Mapping="245" Parent="2" Connects="20,324"/>
+						<Bond ID="177" Mapping="245" Parent="2" Connects="20,325"/>
+						<Bond ID="178" Mapping="245" Parent="2" Connects="21,326"/>
+						<Bond ID="179" Mapping="245" Parent="2" Connects="21,315"/>
+						<Bond ID="180" Mapping="245" Parent="2" Connects="22,315"/>
+						<Bond ID="181" Mapping="245" Parent="2" Connects="22,327"/>
+						<Bond ID="182" Mapping="245" Parent="2" Connects="22,328"/>
+						<Bond ID="183" Mapping="245" Parent="2" Connects="22,323"/>
+						<Bond ID="184" Mapping="245" Parent="2" Connects="23,329"/>
+						<Bond ID="185" Mapping="245" Parent="2" Connects="23,324"/>
+						<Bond ID="186" Mapping="245" Parent="2" Connects="25,323"/>
+						<Bond ID="187" Mapping="245" Parent="2" Connects="25,324"/>
+						<Bond ID="188" Mapping="245" Parent="2" Connects="25,330"/>
+						<Bond ID="189" Mapping="245" Parent="2" Connects="25,327"/>
+						<Bond ID="190" Mapping="245" Parent="2" Connects="26,315"/>
+						<Bond ID="191" Mapping="245" Parent="2" Connects="27,331"/>
+						<Bond ID="192" Mapping="245" Parent="2" Connects="28,332"/>
+						<Bond ID="193" Mapping="245" Parent="2" Connects="28,330"/>
+						<Bond ID="194" Mapping="245" Parent="2" Connects="28,333"/>
+						<Bond ID="195" Mapping="245" Parent="2" Connects="28,324"/>
+						<Bond ID="196" Mapping="245" Parent="2" Connects="28,329"/>
+						<Bond ID="197" Mapping="245" Parent="2" Connects="29,334"/>
+						<Bond ID="198" Mapping="245" Parent="2" Connects="30,335"/>
+						<Bond ID="199" Mapping="245" Parent="2" Connects="30,336"/>
+						<Bond ID="200" Mapping="245" Parent="2" Connects="30,327"/>
+						<Bond ID="201" Mapping="245" Parent="2" Connects="30,330"/>
+						<Bond ID="202" Mapping="245" Parent="2" Connects="31,337"/>
+						<Bond ID="203" Mapping="245" Parent="2" Connects="31,331"/>
+						<Bond ID="204" Mapping="245" Parent="2" Connects="31,329"/>
+						<Bond ID="205" Mapping="245" Parent="2" Connects="31,332"/>
+						<Bond ID="206" Mapping="245" Parent="2" Connects="31,333"/>
+						<Bond ID="207" Mapping="245" Parent="2" Connects="32,334"/>
+						<Bond ID="208" Mapping="245" Parent="2" Connects="32,338"/>
+						<Bond ID="209" Mapping="245" Parent="2" Connects="32,332"/>
+						<Bond ID="210" Mapping="245" Parent="2" Connects="32,331"/>
+						<Bond ID="211" Mapping="245" Parent="2" Connects="33,332"/>
+						<Bond ID="212" Mapping="245" Parent="2" Connects="33,339"/>
+						<Bond ID="213" Mapping="245" Parent="2" Connects="33,334"/>
+						<Bond ID="214" Mapping="245" Parent="2" Connects="33,330"/>
+						<Bond ID="215" Mapping="245" Parent="2" Connects="33,333"/>
+						<Bond ID="216" Mapping="245" Parent="2" Connects="33,340"/>
+						<Bond ID="217" Mapping="245" Parent="2" Connects="33,335"/>
+						<Bond ID="218" Mapping="245" Parent="2" Connects="33,336"/>
+						<Bond ID="219" Mapping="245" Parent="2" Connects="34,341"/>
+						<Bond ID="220" Mapping="245" Parent="2" Connects="34,326"/>
+						<Bond ID="221" Mapping="245" Parent="2" Connects="34,342"/>
+						<Bond ID="222" Mapping="245" Parent="2" Connects="34,343"/>
+						<Bond ID="223" Mapping="245" Parent="2" Connects="34,322"/>
+						<Bond ID="224" Mapping="245" Parent="2" Connects="35,344"/>
+						<Bond ID="225" Mapping="245" Parent="2" Connects="35,345"/>
+						<Bond ID="226" Mapping="245" Parent="2" Connects="35,346"/>
+						<Bond ID="227" Mapping="245" Parent="2" Connects="35,322"/>
+						<Bond ID="228" Mapping="245" Parent="2" Connects="35,347"/>
+						<Bond ID="229" Mapping="245" Parent="2" Connects="35,343"/>
+						<SpaceGroup ID="161" Parent="2" Children="246" Name="P1" DisplayStyle="Solid" AVector="5.62305055238157,-3.376281433826e-007,0" BVector="0,7.95219447864019,0" CVector="0,0,20.9641445127367" Color="255,255,255,255" OrientationBase="C along Z, B in YZ plane" Centering="3D Primitive-Centered" Lattice="3D Triclinic" GroupName="P1" Operators="1,0,0,0,0,1,0,0,0,0,1,0" DisplayRange="0,1,0,1,0,1" LineThickness="2" CylinderRadius="0.2" LabelAxes="1" ActiveSystem="2" ITNumber="1" LongName="P 1" Qualifier="Origin-1" SchoenfliesName="C1-1" System="Triclinic" Class="1"/>
+						<ReciprocalLattice3D ID="246" Parent="161" Visible="0"/>
+						<DistanceStretcher ID="230" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="348" Objects="11,35" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="349" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="231" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="350" Objects="15,7" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="351" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="232" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="352" Objects="27,19" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="353" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="233" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="354" Objects="31,23" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="355" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="234" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="356" Objects="11,15" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="357" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="235" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="358" Objects="11,7" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="359" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="236" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="360" Objects="35,7" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="361" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="237" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="362" Objects="15,27" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="363" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="238" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="364" Objects="7,27" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="365" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="239" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="366" Objects="7,19" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="367" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="240" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="368" Objects="27,31" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="369" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="241" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="370" Objects="27,23" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="371" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+						<DistanceStretcher ID="242" Parent="2" NumTriggerSets="2">
+							<RestrictableMonitorTriggerSet ID="372" Objects="23,19" ShouldAllowDeletions="0" EventMask="13" IsIndexed="1" Properties="XYZ,XYZ"/>
+							<MonitorTriggerSet ID="373" ShouldDefineCommonRoot="0" IsIndexed="1"/>
+						</DistanceStretcher>
+					</IdentityMapping>
+					<ImageMapping ID="374" Element="1,0,0,-3,0,1,0,-2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="375" Element="1,0,0,-2,0,1,0,-2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="376" Element="1,0,0,-1,0,1,0,-2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="377" Element="1,0,0,0,0,1,0,-2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="378" Element="1,0,0,1,0,1,0,-2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="379" Element="1,0,0,2,0,1,0,-2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="380" Element="1,0,0,3,0,1,0,-2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="381" Element="1,0,0,-4,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="382" Element="1,0,0,-3,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="383" Element="1,0,0,-2,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="384" Element="1,0,0,-1,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(222):0,340,219x0,313" NumImages="2">
+						<Atom3d ID="340" Mapping="384" ImageOf="5" Visible="0"/>
+						<Bond ID="313" Mapping="384" ImageOf="226"/>
+					</ImageMapping>
+					<ImageMapping ID="385" Element="1,0,0,0,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(224):0,323,2x0,324,0,327,329,0,330,2x0,333,0,336,205x0,310,2x0,303" NumImages="9">
+						<Atom3d ID="323" Mapping="385" ImageOf="5" Visible="0"/>
+						<Atom3d ID="324" Mapping="385" ImageOf="8" Visible="0"/>
+						<Atom3d ID="327" Mapping="385" ImageOf="10" Visible="0"/>
+						<Atom3d ID="329" Mapping="385" ImageOf="11" Visible="0"/>
+						<Atom3d ID="330" Mapping="385" ImageOf="13" Visible="0"/>
+						<Atom3d ID="333" Mapping="385" ImageOf="16" Visible="0"/>
+						<Atom3d ID="336" Mapping="385" ImageOf="18" Visible="0"/>
+						<Bond ID="310" Mapping="385" ImageOf="225"/>
+						<Bond ID="303" Mapping="385" ImageOf="228"/>
+					</ImageMapping>
+					<ImageMapping ID="386" Element="1,0,0,1,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(15):12x0,325,0,328" NumImages="2">
+						<Atom3d ID="325" Mapping="386" ImageOf="16" Visible="0"/>
+						<Atom3d ID="328" Mapping="386" ImageOf="18" Visible="0"/>
+					</ImageMapping>
+					<ImageMapping ID="387" Element="1,0,0,2,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="388" Element="1,0,0,3,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="389" Element="1,0,0,4,0,1,0,-1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="390" Element="1,0,0,-5,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="391" Element="1,0,0,-4,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="392" Element="1,0,0,-3,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="393" Element="1,0,0,-2,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="394" Element="1,0,0,-1,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(225):0,6+316,8x0,2+331,2+334,3+337,135x0,247,11x0,282,3x0,291,2+248,9x0,250,28x0,277,292,314,289,283,276,2x0,284,0,290" NumImages="27">
+						<Atom3d ID="316" Mapping="394" ImageOf="5" Visible="0"/>
+						<Atom3d ID="317" Mapping="394" ImageOf="6" Visible="0"/>
+						<Atom3d ID="318" Mapping="394" ImageOf="7" Visible="0"/>
+						<Atom3d ID="319" Mapping="394" ImageOf="8" Visible="0"/>
+						<Atom3d ID="320" Mapping="394" ImageOf="9" Visible="0"/>
+						<Atom3d ID="321" Mapping="394" ImageOf="10" Visible="0"/>
+						<Atom3d ID="331" Mapping="394" ImageOf="19" Visible="0"/>
+						<Atom3d ID="332" Mapping="394" ImageOf="20" Visible="0"/>
+						<Atom3d ID="334" Mapping="394" ImageOf="21" Visible="0"/>
+						<Atom3d ID="335" Mapping="394" ImageOf="22" Visible="0"/>
+						<Atom3d ID="337" Mapping="394" ImageOf="23" Visible="0"/>
+						<Atom3d ID="338" Mapping="394" ImageOf="24" Visible="0"/>
+						<Atom3d ID="339" Mapping="394" ImageOf="25" Visible="0"/>
+						<Bond ID="247" Mapping="394" ImageOf="162"/>
+						<Bond ID="282" Mapping="394" ImageOf="174"/>
+						<Bond ID="291" Mapping="394" ImageOf="178"/>
+						<Bond ID="248" Mapping="394" ImageOf="179"/>
+						<Bond ID="249" Mapping="394" ImageOf="180"/>
+						<Bond ID="250" Mapping="394" ImageOf="190"/>
+						<Bond ID="277" Mapping="394" ImageOf="219"/>
+						<Bond ID="292" Mapping="394" ImageOf="220"/>
+						<Bond ID="314" Mapping="394" ImageOf="221"/>
+						<Bond ID="289" Mapping="394" ImageOf="222"/>
+						<Bond ID="283" Mapping="394" ImageOf="223"/>
+						<Bond ID="276" Mapping="394" ImageOf="224"/>
+						<Bond ID="284" Mapping="394" ImageOf="227"/>
+						<Bond ID="290" Mapping="394" ImageOf="229"/>
+					</ImageMapping>
+					<ImageMapping ID="395" Element="1,0,0,1,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(213):315,6x0,344,341,2x0,322,343,326,14x0,342,129x0,251,259,262,252,263,268,253,260,269,261,254,17x0,296,299,4x0,304,307,3x0,309,297,0,300,0,305,311,301,298,302,312,306,3x0,308" NumImages="33">
+						<Atom3d ID="315" Mapping="395" ImageOf="4" Visible="0"/>
+						<Atom3d ID="344" Mapping="395" ImageOf="11" Visible="0"/>
+						<Atom3d ID="341" Mapping="395" ImageOf="12" Visible="0"/>
+						<Atom3d ID="322" Mapping="395" ImageOf="15" Visible="0"/>
+						<Atom3d ID="343" Mapping="395" ImageOf="16" Visible="0"/>
+						<Atom3d ID="326" Mapping="395" ImageOf="17" Visible="0"/>
+						<Atom3d ID="342" Mapping="395" ImageOf="32" Visible="0"/>
+						<Bond ID="251" Mapping="395" ImageOf="163"/>
+						<Bond ID="259" Mapping="395" ImageOf="164"/>
+						<Bond ID="262" Mapping="395" ImageOf="165"/>
+						<Bond ID="252" Mapping="395" ImageOf="166"/>
+						<Bond ID="263" Mapping="395" ImageOf="167"/>
+						<Bond ID="268" Mapping="395" ImageOf="168"/>
+						<Bond ID="253" Mapping="395" ImageOf="169"/>
+						<Bond ID="260" Mapping="395" ImageOf="170"/>
+						<Bond ID="269" Mapping="395" ImageOf="171"/>
+						<Bond ID="261" Mapping="395" ImageOf="172"/>
+						<Bond ID="254" Mapping="395" ImageOf="173"/>
+						<Bond ID="296" Mapping="395" ImageOf="191"/>
+						<Bond ID="299" Mapping="395" ImageOf="192"/>
+						<Bond ID="304" Mapping="395" ImageOf="197"/>
+						<Bond ID="307" Mapping="395" ImageOf="198"/>
+						<Bond ID="309" Mapping="395" ImageOf="202"/>
+						<Bond ID="297" Mapping="395" ImageOf="203"/>
+						<Bond ID="300" Mapping="395" ImageOf="205"/>
+						<Bond ID="305" Mapping="395" ImageOf="207"/>
+						<Bond ID="311" Mapping="395" ImageOf="208"/>
+						<Bond ID="301" Mapping="395" ImageOf="209"/>
+						<Bond ID="298" Mapping="395" ImageOf="210"/>
+						<Bond ID="302" Mapping="395" ImageOf="211"/>
+						<Bond ID="312" Mapping="395" ImageOf="212"/>
+						<Bond ID="306" Mapping="395" ImageOf="213"/>
+						<Bond ID="308" Mapping="395" ImageOf="217"/>
+					</ImageMapping>
+					<ImageMapping ID="396" Element="1,0,0,2,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="397" Element="1,0,0,3,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="398" Element="1,0,0,4,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="399" Element="1,0,0,5,0,1,0,0,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="400" Element="1,0,0,-4,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="401" Element="1,0,0,-3,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="402" Element="1,0,0,-2,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="403" Element="1,0,0,-1,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(178):172x0,285,4x0,293" NumImages="2">
+						<Bond ID="285" Mapping="403" ImageOf="177"/>
+						<Bond ID="293" Mapping="403" ImageOf="182"/>
+					</ImageMapping>
+					<ImageMapping ID="404" Element="1,0,0,0,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(214):16x0,347,2x0,345,150x0,255,264,4x0,270,0,256,273,265,257,266,278,271,3x0,279,286,267,274,2x0,294,272,280,2x0,275,0,287,7x0,281,288,2x0,295" NumImages="24">
+						<Atom3d ID="347" Mapping="404" ImageOf="20" Visible="0"/>
+						<Atom3d ID="345" Mapping="404" ImageOf="23" Visible="0"/>
+						<Bond ID="255" Mapping="404" ImageOf="175"/>
+						<Bond ID="264" Mapping="404" ImageOf="176"/>
+						<Bond ID="270" Mapping="404" ImageOf="181"/>
+						<Bond ID="256" Mapping="404" ImageOf="183"/>
+						<Bond ID="273" Mapping="404" ImageOf="184"/>
+						<Bond ID="265" Mapping="404" ImageOf="185"/>
+						<Bond ID="257" Mapping="404" ImageOf="186"/>
+						<Bond ID="266" Mapping="404" ImageOf="187"/>
+						<Bond ID="278" Mapping="404" ImageOf="188"/>
+						<Bond ID="271" Mapping="404" ImageOf="189"/>
+						<Bond ID="279" Mapping="404" ImageOf="193"/>
+						<Bond ID="286" Mapping="404" ImageOf="194"/>
+						<Bond ID="267" Mapping="404" ImageOf="195"/>
+						<Bond ID="274" Mapping="404" ImageOf="196"/>
+						<Bond ID="294" Mapping="404" ImageOf="199"/>
+						<Bond ID="272" Mapping="404" ImageOf="200"/>
+						<Bond ID="280" Mapping="404" ImageOf="201"/>
+						<Bond ID="275" Mapping="404" ImageOf="204"/>
+						<Bond ID="287" Mapping="404" ImageOf="206"/>
+						<Bond ID="281" Mapping="404" ImageOf="214"/>
+						<Bond ID="288" Mapping="404" ImageOf="215"/>
+						<Bond ID="295" Mapping="404" ImageOf="218"/>
+					</ImageMapping>
+					<ImageMapping ID="405" Element="1,0,0,1,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="ci(212):27x0,346,183x0,258" NumImages="2">
+						<Atom3d ID="346" Mapping="405" ImageOf="31" Visible="0"/>
+						<Bond ID="258" Mapping="405" ImageOf="216"/>
+					</ImageMapping>
+					<ImageMapping ID="406" Element="1,0,0,2,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="407" Element="1,0,0,3,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="408" Element="1,0,0,4,0,1,0,1,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="409" Element="1,0,0,-3,0,1,0,2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="410" Element="1,0,0,-2,0,1,0,2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="411" Element="1,0,0,-1,0,1,0,2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="412" Element="1,0,0,0,0,1,0,2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="413" Element="1,0,0,1,0,1,0,2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="414" Element="1,0,0,2,0,1,0,2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<ImageMapping ID="415" Element="1,0,0,3,0,1,0,2,0,0,1,0" Constraint="1,0,0,0,0,1,0,0,0,0,1,0"/>
+					<MappingRepairs NumRepairs="0"/>
+				</MappingFamily>
+				<InfiniteMapping ID="3" Element="1,0,0,0,0,1,0,0,0,0,1,0" MappedObjects="2"/>
+			</MappingSet>
+			<OriginalObjects ID="416">
+				<SetCollection Objects="ci(32):32+4"/>
+			</OriginalObjects>
+		</SymmetrySystem>
+	</AtomisticTreeRoot>
+</XSD>
